@@ -1,0 +1,22 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B1220" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VN TASK SPEAKER" android:textColor="#16C7B7" android:textStyle="bold" android:textSize="13sp" android:letterSpacing="0.14"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your day.&#10;Under control." android:textColor="#F4F7FB" android:textStyle="bold" android:textSize="32sp" android:layout_marginTop="8dp"/>
+<TextView android:id="@+id/tvIntro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reminders spoken on time." android:textColor="#9AAAC0" android:textSize="14sp" android:layout_marginTop="8dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/panel" android:padding="16dp" android:layout_marginTop="24dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ADD A TASK" android:textColor="#16C7B7" android:textStyle="bold" android:textSize="12sp"/>
+<EditText android:id="@+id/etTask" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54dp" android:hint="Today at 9:30 PM buy Colgate" android:textColor="#F4F7FB" android:textColorHint="#718198" android:inputType="textCapSentences" android:backgroundTint="#34465F" android:padding="8dp" android:layout_marginTop="8dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+<Button android:id="@+id/btnVoice" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="🎙 SPEAK" android:textColor="#F4F7FB" android:backgroundTint="#26364D"/>
+<Button android:id="@+id/btnAdd" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:layout_marginStart="10dp" android:text="＋ ADD TASK" android:textColor="#07131F" android:background="@drawable/action_button"/>
+</LinearLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Try: Tomorrow at 8 AM call the shop" android:textColor="#718198" android:textSize="12sp" android:layout_marginTop="10dp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="28dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="YOUR TASKS" android:textColor="#F4F7FB" android:textStyle="bold" android:textSize="18sp"/>
+<TextView android:id="@+id/tvCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 active" android:textColor="#9AAAC0" android:textSize="12sp"/>
+</LinearLayout>
+<TextView android:id="@+id/tvEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No tasks yet. Add one above and VN will remind you." android:textColor="#718198" android:textSize="14sp" android:padding="20dp" android:gravity="center" android:background="@drawable/panel" android:layout_marginTop="12dp"/>
+<LinearLayout android:id="@+id/taskContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="10dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reminders repeat every 5 minutes until you tap I HAVE STARTED. Allow notifications and exact alarms for reliable reminders." android:textColor="#718198" android:textSize="12sp" android:layout_marginTop="24dp"/>
+</LinearLayout></ScrollView>

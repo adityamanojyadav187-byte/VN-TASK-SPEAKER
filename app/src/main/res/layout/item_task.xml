@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="@drawable/panel" android:layout_marginBottom="10dp">
+<TextView android:id="@+id/taskTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#F4F7FB" android:textSize="16sp" android:textStyle="bold"/>
+<TextView android:id="@+id/taskTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#9AAAC0" android:textSize="12sp" android:layout_marginTop="5dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+<Button android:id="@+id/btnStarted" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="I HAVE STARTED" android:textColor="#07131F" android:background="@drawable/action_button"/>
+<Button android:id="@+id/btnDelete" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="8dp" android:text="DELETE" android:textColor="#F4F7FB" android:backgroundTint="#26364D"/>
+</LinearLayout></LinearLayout>
